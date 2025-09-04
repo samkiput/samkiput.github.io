@@ -1,0 +1,134 @@
+body {
+    font-family: Inter, Arial;
+    background: #0c1726 ;
+    color: #e6eef8;
+    margin: 0;
+}
+
+.wrap {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #0f2236;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #e6eef8;
+}
+
+
+h1 {
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.navbar .card a{
+    margin-left: 15px;
+    text-decoration: none;
+    color: #bfe0ff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+
+
+.navbar .card a:hover {
+    background: #1e90ff;
+}
+
+
+
+label {
+    display: block;
+    margin-top: 8px;
+    font-size: 14px;
+    color: #b7c7d9;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    background: transparent;
+    color: #e6eef8;
+    margin-top: 6px;
+}
+
+button {
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #1e90ff;
+    color: white;
+    cursor: pointer;
+    width: 100%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    text-align: left;
+}
+
+th {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+a {
+    color: #60a5fa;
+}
+
+.err {
+    background: #ffdddd;
+    color: #660000;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #0b2b50;
+    color: #bfe0ff;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.wrap {
+    margin-top: 80px; /* sesuaikan dengan tinggi navbar */
+}

@@ -1,0 +1,42 @@
+[
+    {
+        "username": "Admin",
+        "email": "admin.151601056@gmail.com",
+        "kelas": "admin",
+        "absen": "0",
+        "password": "admin.151601056",
+        "role": "admin"
+    },
+    {
+        "username": "samkip",
+        "email": "samuelll@gmail.com",
+        "kelas": "13",
+        "absen": "23",
+        "password": "123",
+        "role": "user"
+    },
+    {
+        "username": "samuel",
+        "email": "kianaputrasamuel@gmail.com",
+        "kelas": "11",
+        "absen": "33",
+        "password": "skp.1516",
+        "role": "user"
+    },
+    {
+        "username": "samkiputt",
+        "email": "samuel@gmail.com",
+        "kelas": "12",
+        "absen": "23",
+        "password": "12345678",
+        "role": "user"
+    },
+    {
+        "username": "samkiputtt",
+        "email": "samuell@gmail.com",
+        "kelas": "12",
+        "absen": "23",
+        "password": "12345678910",
+        "role": "user"
+    }
+]
